@@ -1,0 +1,41 @@
+@import 'normalize';
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes slide {
+    from {
+        left: 0;
+    }
+
+    to {
+        left: 50%;
+    }
+}
+
+.krug:hover{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    animation: slide 2s ease-in-out 0.5s infinite alternate;
+    
+    & circle:hover{
+        position: absolute;
+        cursor: pointer;
+        fill: aqua;
+        stroke: rgb(0, 0, 255);
+        stroke-width: 7;
+        opacity:0.4; 
+        
+                
+    }
+    
+}
+    
+
+    
+    
+
+
